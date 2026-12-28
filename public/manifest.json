@@ -1,1 +1,10 @@
-
+{
+  "name": "OptiFrame — 1080p 50MB Video Optimizer",
+  "short_name": "OptiFrame",
+  "description": "Client-side MP4 optimizer: Auto-Inspect, Lossless Remux (faststart), hapus metadata Lavf, custom box free watermark, dan Smart Fit 50 MB.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#10b981",
+  "orientation": "portrait"
+}
